@@ -6,6 +6,8 @@ implements all 336 GL 1.1 entry points and all 39 core GLX entry points,
 and dispatches eligible geometry and raster operations to Sun XGL. Mesa's
 SGI GLU 1.3 implementation is included as `libGLU`.
 
+Note: this is an AI-coded template and not ready for use.
+
 The GLX binding provides visual/FBConfig selection, contexts and sharing,
 windows, pixmaps, pixmap-backed pbuffers, double buffering, separate draw/read
 surfaces, context copying, X fonts, and procedure lookup. It uses Xlib directly;
